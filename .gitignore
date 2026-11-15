@@ -1,0 +1,18 @@
+# Build trees
+build/
+build_*/
+
+# Local-only data: benchmark scripts/logs, paper PDFs, machine notes
+bench/
+results/logs/
+papers/
+docs/
+
+# Tool and editor droppings
+__pycache__/
+.*
+
+# Local working notes, not part of the repository
+CLAUDE.md
+BUILDING.md
+third_party/
